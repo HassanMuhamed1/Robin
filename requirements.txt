@@ -1,0 +1,14 @@
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.2
+tensorflow-intel==2.18.0
+pandas==2.2.2
+joblib==1.4.2
+markupsafe==3.0.2
+ydata-profiling==4.12.1
+folium==0.20.0
+streamlit-folium==0.25.3
+branca==0.8.2
+packaging==24.2
+xyzservices==2025.4.0
+robin-logistics-env==3.3.0
